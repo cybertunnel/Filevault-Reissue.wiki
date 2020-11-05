@@ -31,7 +31,7 @@ Filevault Reissue allows you to configure specific settings to better brand it f
 			<key>passwordPlaceholder</key>
 			<string>Passw0rd</string>
 			<key>moreInformationText</key>
-        <string>Please visit the company's internal website for more information around this utility.</string>
+                        <string>Please visit the company's internal website for more information around this utility.</string>
 			<key>PayloadDescription</key>
 			<string>Filevault Reissue Utility Settings</string>
 			<key>PayloadDisplayName</key>
