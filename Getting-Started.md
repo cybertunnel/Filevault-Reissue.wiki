@@ -103,6 +103,8 @@ file path: `/Library/Preferences/com.github.cybertunnel.Filevault-Reissue.plist`
 
 # Attempting Silent Reissue
 
+For a more detailed description of this feature, check out [Advanced](Advanced).
+
 This tool provides a method to reissuing a key silently and then prompt the user for their credentials if it fails. Below is an example of attempting to reissue a recovery key using the username `macadmin` and passwords of `P@$$\/\/0rc|` and `P@sSW0rD`:
 
-`sudo "/Library/Application Support/Acme/Filevault Reissue.app/Contents/MacOS/Filevault Reissue" --admin-passwords="P@\$\$\\/\\/0rc\|","P@sSW0rD"`
+`sudo "/Library/Application Support/Acme/Filevault Reissue.app/Contents/MacOS/Filevault Reissue" --admin-usernames="macadmin" --admin-passwords="P@\$\$\\/\\/0rc\|","P@sSW0rD"`
