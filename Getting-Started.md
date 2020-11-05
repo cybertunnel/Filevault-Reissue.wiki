@@ -15,7 +15,29 @@ Filevault Reissue allows you to configure specific settings to better brand it f
 
 ## Example Plist
 
+file path: `/Library/Preferences/com.github.cybertunnel.Filevault-Reissue.plist`
+
 ```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>viewTitle</key>
+        <string>Acme Corporation</string>
+        <key>viewInstructions</key>
+        <string>The Filevault Recovery Key that is stored in the management solution is not valid and may lead to data loss. The recovery key is used to unlock your device in the event of a lost or forgotten password.</string>
+        <key>viewLogoPath</key>
+        <string>/Library/Application Support/Acme/logos/example.png</string>
+        <key>suppressRecoveryKey</key>
+        <false />
+        <key>usernamePlaceholder</key>
+        <string>Username</string>
+        <key>passwordPlaceholder</key>
+        <string>Passw0rd</string>
+        <key>moreInformationText</key>
+        <string>Please visit the company's internal website for more information around this utility.</string>
+</dict>
+</plist>
 ```
 
 # Attempting Silent Reissue
