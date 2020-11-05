@@ -2,9 +2,13 @@ This section outlines some of the more advanced features of Filevault Reissue.
 
 # Silent Reissue Attempt
 
-If you have a company or school wide local administrator on all devices, you can use the silent reissue feature with Filevault Reissue. The example below attempts to reissue the recovery key using `macadmin` with the passwords `P@ssword` and `C@ng3Me!`.
+If you have a company or school with standard local administrator accounts and know their passwords, this might help enhance the end user experience. When using this advanced feature, the only time the user would get prompted for their credentials is if:
+- The administrator accounts don't exist, or not enabled in Filevault
+- The administrator passwords don't match those provided
 
-` `
+Using the below command, `--admin-usernames` accepts usernames split with a comma between them like: `admin1,admin2`. `--admin-passwords` do the same thing where `password1,password2` both would be attempted.
+
+`sudo "/Library/Application Support/Acme/Filevault Reissue.app/Contents/MacOS/Filevault Reissue" --admin-usernames="macadmin","itadmin" --admin-passwords="p@ssword2","P@sSW0rD"`
 
 ## Security Note
 
